@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile | Project 1</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; color: white; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    @font-face {
+    font-family: "Inter Bold";
+    src: url("assets/fonts/static/inter-bold.ttf") format("truetype");
+    font-weight: bold;
+    font-style: normal;
+    }
+
+    @font-face {
+    font-family: "Inter Regular";
+    src: url("assets/fonts/static/Inter-Regular.ttf");
+    font-weight: bold;
+    font-style: normal;
+    }
+
+    @font-face {
+    font-family: "Inter SemiBold";
+    src: url("assets/fonts/static/Inter-SemiBold.ttf");
+    font-weight: normal;
+    font-style: normal;
+    }
+
+
+
+    /*body style*/
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      background-color: hsl(0, 0%, 8%);
+    }
+    /*style the main container*/
+
+    .main-container {
+      background-color: hsl(0, 0%, 12%);
+      display: flex;
+      flex-direction: column;
+      /*justify-content: center;*/
+      align-items: center;
+      height: 555px;
+      width: 350px;
+      border-radius: 3%;
+
+    }
+
+    /* image container design*/
+    .image-container {
+      border-radius: 50%;
+      height: 85px;
+      margin-top: 35px
+    }
+
+    /*name styling*/
+    .name {
+      color: white;
+      font-family: "Inter Regular", sans-serif;
+      font-size:x-large;
+      margin-bottom: 0%;
+      
+    }
+
+    .location {
+      font-family: "inter Bold", sans-serif;
+      color: hsl(75, 94%, 57%);
+      font-size: 13px;
+      margin-top: 3%;
+      
+    }
+
+    .skills {
+      font-family: "Inter Regular", sans-serif;
+      color: white;
+      font-size: small;
+      margin-bottom: 5%;
+      font-size: 13px;
+     
+      
+      
+    }
+
+    /*button styling*/
+    .button-container {
+      width: 300px;
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      border-style: none;
+      
+    }
+
+    .git-btn,
+    .front-btn,
+    .link-btn,
+    .twitter-btn,
+    .insta-btn
+    {
+      height: 40px;
+      cursor: pointer;
+      color: hsl(0, 0%, 100%);
+      background-color: hsl(0, 0%, 20%);
+      border-style: none;
+      margin-top: 2.5%;
+      border-radius: 7px;
+      margin-bottom: 2.5%;
+      font-family: "inter semibold", sans-serif;
+    }
+
+    .git-btn:hover,
+    .front-btn:hover,
+    .link-btn:hover,
+    .twitter-btn:hover,
+    .insta-btn:hover {
+      background-color: hsl(75, 94%, 57%);
+      color: black;
+      
+    }
+
+
+
+  </style>
+</head>
+<body>
+  <div class="main-container">
+    <img src="/assets/images/avatar-jessica.jpeg" class="image-container">
+
+    <h1 class="name">Jessica Randall</h1>
+    <p class="location">London, United Kingdom</p>
+    <p class="skills">"Front-end developer and avid reader."</p>
+
+    <div class="button-container">
+      <button class="git-btn">GitHub</button>
+      <button class="front-btn">Frontend Mentor</button>
+      <button class="link-btn">LinkedIn</button>
+      <button class="twitter-btn">Twitter</button>
+      <button class="insta-btn">Instagram</button>
+    </div>
+  </div>
+  
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">John Chi</a>.
+  </div>
+</body>
+</html>
